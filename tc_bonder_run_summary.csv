@@ -1,0 +1,4 @@
+run,result,time_s,target_C,target_N,peak_C,peak_N
+1,COMPLETE,49.7,150,30,150.00,30.00
+2,OVERLOAD,2.5,150,30,48.50,40.00
+3,OPERATOR_STOP,15.2,150,30,148.47,0.00
